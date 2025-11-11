@@ -1,0 +1,32 @@
+/*
+Name: Gustavo
+Student ID: 101488574
+*/
+.form-wrapper {
+  border: 2px solid #6f42c1;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.btn-purple {
+  background-color: #6f42c1;
+  border-color: #6f42c1;
+  color: #fff;
+}
+.btn-purple:hover {
+  background-color: #5a36a3;
+  border-color: #5a36a3;
+}
+
+.result {
+  border: 2px solid #6f42c1;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.result-label {
+  color: #6f42c1;
+  font-weight: 700;
+  margin-right: 6px;
+}
+
